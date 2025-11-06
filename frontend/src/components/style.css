@@ -1,0 +1,149 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a2d9ff, #d0e8ff);
+  min-height: 100vh;
+  margin: 0;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-container {
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  color: #0d47a1;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 3px #fff;
+}
+
+.tabs {
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  background: #1976d2;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-btn:hover {
+  background: #0d47a1;
+}
+
+.tab-btn.active {
+  background: #0d47a1;
+  transform: scale(1.05);
+}
+
+.content-area {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 500px;
+  text-align: left;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.card h2 {
+  color: #0d47a1;
+  border-bottom: 2px solid #1976d2;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #1976d2;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.input-group button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-group button:hover {
+  background: #0d47a1;
+}
+
+.result {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.result img {
+  margin-top: 10px;
+  width: 64px;
+  height: 64px;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.quote {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #333;
+  text-align: center;
+}
+
+.quote footer {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #0d47a1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .input-group {
+    flex-direction: column;
+  }
+
+  .input-group button {
+    width: 100%;
+  }
+
+  .card {
+    text-align: center;
+  }
+}
